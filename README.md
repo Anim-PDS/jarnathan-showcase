@@ -21,6 +21,10 @@ These are development goals, not promises of finished features.
 
 ## Current status
 
+**Latest update — November 16, 2026:** [Backend recovery, encrypted backups, iOS integration and the V1 roadmap](progress/2026-11-16.md).
+
+A real encrypted backup/restore check and real iPhone-to-assistant messaging have been demonstrated. JAR-15 recovery/security acceptance and JAR-02 iOS acceptance remain open; the update distinguishes completed, isolated and planned work.
+
 Jarnathan is actively being developed. There is no public release or download available through this showcase yet.
 
 This public space is for selected progress updates and community feedback. It contains no application source code or personal runtime data.
